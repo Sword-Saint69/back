@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+httpx
+curl_cffi
+cryptography
+firebase-admin

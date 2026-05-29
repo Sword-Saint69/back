@@ -1,0 +1,1 @@
+import{k as r,S as c,m as l,Z as m,u as d}from"./DRKKLVYj.js";const g=r(async()=>{let e,t;const{user:i,loading:s}=c();s.value&&([e,t]=l(()=>new Promise(a=>{const o=m(s,u=>{u||(o(),a())});setTimeout(()=>{o(),a()},4e3)})),await e,t());const n=!!localStorage.getItem("dex-session");if(!i.value&&!n)return d("/")});export{g as default};

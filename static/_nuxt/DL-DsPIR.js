@@ -1,0 +1,1 @@
+import{k as c,S as m,m as d,Z as f,u}from"./DRKKLVYj.js";const p=c(async()=>{let e,t;const{user:n,isAdmin:o,loading:a}=m();if(a.value&&([e,t]=d(()=>new Promise(s=>{const i=f(a,r=>{r||(i(),s())});setTimeout(()=>{i(),s()},4e3)})),await e,t()),!n.value)return u("/");if(!o.value)return u("/checker")});export{p as default};
